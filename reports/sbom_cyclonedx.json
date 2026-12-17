@@ -1,0 +1,789 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:dbdcc7b0-708f-4ed8-a782-8b13907be1f3",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T21:46:46Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "escaner-dependencias-sbom",
+          "version": "1.0.0",
+          "description": "Generador offline de SBOM CycloneDX 1.5 y auditor SCA multi-ecosistema (PyPI, npm, Maven)"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "app:polyglot-banking-microservice@1.0.0",
+      "name": "polyglot-banking-microservice",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/express@4.18.2",
+      "name": "express",
+      "version": "4.18.2",
+      "scope": "required",
+      "purl": "pkg:npm/express@4.18.2",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/axios@1.5.1",
+      "name": "axios",
+      "version": "1.5.1",
+      "scope": "required",
+      "purl": "pkg:npm/axios@1.5.1",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.18",
+      "name": "lodash",
+      "version": "4.17.18",
+      "scope": "required",
+      "purl": "pkg:npm/lodash@4.17.18",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jsonwebtoken@8.5.1",
+      "name": "jsonwebtoken",
+      "version": "8.5.1",
+      "scope": "required",
+      "purl": "pkg:npm/jsonwebtoken@8.5.1",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/helmet@8.0.0",
+      "name": "helmet",
+      "version": "8.0.0",
+      "scope": "required",
+      "purl": "pkg:npm/helmet@8.0.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/zod@3.23.8",
+      "name": "zod",
+      "version": "3.23.8",
+      "scope": "required",
+      "purl": "pkg:npm/zod@3.23.8",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/eslint@9.12.0",
+      "name": "eslint",
+      "version": "9.12.0",
+      "scope": "optional",
+      "purl": "pkg:npm/eslint@9.12.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jest@29.7.0",
+      "name": "jest",
+      "version": "29.7.0",
+      "scope": "optional",
+      "purl": "pkg:npm/jest@29.7.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "source_manifest",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "name": "log4j-core",
+      "version": "2.14.1",
+      "scope": "required",
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "org.apache.logging.log4j"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+      "name": "spring-webmvc",
+      "version": "5.3.17",
+      "scope": "required",
+      "purl": "pkg:maven/org.springframework/spring-webmvc@5.3.17",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "org.springframework"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+      "name": "jackson-databind",
+      "version": "2.13.2",
+      "scope": "required",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "com.fasterxml.jackson.core"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "name": "slf4j-api",
+      "version": "2.0.16",
+      "scope": "required",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.16",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "org.slf4j"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.postgresql/postgresql@42.7.4",
+      "name": "postgresql",
+      "version": "42.7.4",
+      "scope": "required",
+      "purl": "pkg:maven/org.postgresql/postgresql@42.7.4",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "org.postgresql"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.2",
+      "name": "junit-jupiter",
+      "version": "5.11.2",
+      "scope": "optional",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.11.2",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "maven"
+        },
+        {
+          "name": "source_manifest",
+          "value": "pom.xml"
+        }
+      ],
+      "group": "org.junit.jupiter"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@5.3.1",
+      "name": "PyYAML",
+      "version": "5.3.1",
+      "scope": "required",
+      "purl": "pkg:pypi/pyyaml@5.3.1",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pillow@10.0.0",
+      "name": "Pillow",
+      "version": "10.0.0",
+      "scope": "required",
+      "purl": "pkg:pypi/pillow@10.0.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@1.26.16",
+      "name": "urllib3",
+      "version": "1.26.16",
+      "scope": "required",
+      "purl": "pkg:pypi/urllib3@1.26.16",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/cryptography@41.0.3",
+      "name": "cryptography",
+      "version": "41.0.3",
+      "scope": "required",
+      "purl": "pkg:pypi/cryptography@41.0.3",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.2",
+      "name": "Jinja2",
+      "version": "3.1.2",
+      "scope": "required",
+      "purl": "pkg:pypi/jinja2@3.1.2",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.28.0",
+      "name": "requests",
+      "version": "2.28.0",
+      "scope": "required",
+      "purl": "pkg:pypi/requests@2.28.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/fastapi@0.115.4",
+      "name": "fastapi",
+      "version": "0.115.4",
+      "scope": "required",
+      "purl": "pkg:pypi/fastapi@0.115.4",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pydantic@2.9.2",
+      "name": "pydantic",
+      "version": "2.9.2",
+      "scope": "required",
+      "purl": "pkg:pypi/pydantic@2.9.2",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/uvicorn@0.32.0",
+      "name": "uvicorn",
+      "version": "0.32.0",
+      "scope": "required",
+      "purl": "pkg:pypi/uvicorn@0.32.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pytest@9.2.0",
+      "name": "pytest",
+      "version": "9.2.0",
+      "scope": "required",
+      "purl": "pkg:pypi/pytest@9.2.0",
+      "properties": [
+        {
+          "name": "ecosystem",
+          "value": "pypi"
+        },
+        {
+          "name": "source_manifest",
+          "value": "requirements.txt"
+        }
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2021-44228",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 10.0,
+          "severity": "critical",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Apache Log4j2 evalúa expresiones JNDI no confiables dentro de mensajes de registro, permitiendo carga remota de clases y RCE sin autenticación.",
+      "recommendation": "Actualizar org.apache.logging.log4j:log4j-core a >= 2.17.1 en pom.xml y verificar dependencias transitivas con `mvn dependency:tree`.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+        }
+      ],
+      "cwes": [
+        917
+      ]
+    },
+    {
+      "id": "CVE-2020-14343",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 9.8,
+          "severity": "critical",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "El cargador FullLoader en PyYAML < 5.4 permite instanciar objetos Python arbitrarios al procesar archivos YAML no confiables.",
+      "recommendation": "Ejecutar `pip install 'PyYAML>=5.4'` y usar siempre `yaml.safe_load()`.",
+      "affects": [
+        {
+          "ref": "pkg:pypi/pyyaml@5.3.1"
+        }
+      ],
+      "cwes": [
+        20
+      ]
+    },
+    {
+      "id": "CVE-2022-22965",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 9.8,
+          "severity": "critical",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Spring MVC en JDK 9+ permite acceder a propiedades del ClassLoader mediante parámetros HTTP enlazados a objetos Java, logrando RCE.",
+      "recommendation": "Actualizar org.springframework:spring-webmvc a >= 5.3.18 (o rama 6.x) en pom.xml y recompilar el artefacto.",
+      "affects": [
+        {
+          "ref": "pkg:maven/org.springframework/spring-webmvc@5.3.17"
+        }
+      ],
+      "cwes": [
+        94
+      ]
+    },
+    {
+      "id": "CVE-2023-43804",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "urllib3 no elimina la cabecera `Cookie` al seguir redirecciones HTTP hacia un origen diferente, exponiendo tokens de sesión.",
+      "recommendation": "Ejecutar `pip install 'urllib3>=1.26.17'` (o rama `>=2.0.7`).",
+      "affects": [
+        {
+          "ref": "pkg:pypi/urllib3@1.26.16"
+        }
+      ],
+      "cwes": [
+        200
+      ]
+    },
+    {
+      "id": "CVE-2023-50447",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 8.1,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "El parámetro environment de `PIL.ImageMath.eval()` permite inyección y ejecución de código Python arbitrario si recibe claves controladas.",
+      "recommendation": "Ejecutar `pip install 'Pillow>=10.2.0'` y evitar expresiones dinámicas.",
+      "affects": [
+        {
+          "ref": "pkg:pypi/pillow@10.0.0"
+        }
+      ],
+      "cwes": [
+        94
+      ]
+    },
+    {
+      "id": "CVE-2022-23529",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 7.6,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Un objeto malicioso pasado como `secretOrPublicKey` en `jwt.verify()` puede sobrescribir el método `toString()` y derivar en RCE.",
+      "recommendation": "Ejecutar `npm install jsonwebtoken@^9.0.0` y validar claves estrictamente.",
+      "affects": [
+        {
+          "ref": "pkg:npm/jsonwebtoken@8.5.1"
+        }
+      ],
+      "cwes": [
+        20
+      ]
+    },
+    {
+      "id": "CVE-2022-42003",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Con UNWRAP_SINGLE_VALUE_ARRAYS habilitado, payloads JSON profundamente anidados agotan la memoria de la JVM causando DoS.",
+      "recommendation": "Actualizar com.fasterxml.jackson.core:jackson-databind a >= 2.13.4.2 (recomendado 2.17+).",
+      "affects": [
+        {
+          "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.13.2"
+        }
+      ],
+      "cwes": [
+        502
+      ]
+    },
+    {
+      "id": "CVE-2024-26130",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 7.5,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Invocar `serialize_key_and_certificates` con certificados y claves no coincidentes provoca una caída del intérprete Python (segfault / DoS).",
+      "recommendation": "Ejecutar `pip install 'cryptography>=42.0.4'`.",
+      "affects": [
+        {
+          "ref": "pkg:pypi/cryptography@41.0.3"
+        }
+      ],
+      "cwes": [
+        476
+      ]
+    },
+    {
+      "id": "CVE-2020-8203",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 7.4,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Un atacante puede contaminar `Object.prototype` enviando rutas con `__proto__` o `constructor.prototype` a `_.zipObjectDeep()`.",
+      "recommendation": "Ejecutar `npm install lodash@^4.17.21`.",
+      "affects": [
+        {
+          "ref": "pkg:npm/lodash@4.17.18"
+        }
+      ],
+      "cwes": [
+        1321
+      ]
+    },
+    {
+      "id": "CVE-2021-23337",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 7.2,
+          "severity": "high",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "El parámetro `variable` de `_.template()` no se sanitiza adecuadamente, permitiendo inyección y ejecución de código JavaScript arbitrario.",
+      "recommendation": "Ejecutar `npm install lodash@^4.17.21`.",
+      "affects": [
+        {
+          "ref": "pkg:npm/lodash@4.17.18"
+        }
+      ],
+      "cwes": [
+        94
+      ]
+    },
+    {
+      "id": "CVE-2023-45857",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 6.5,
+          "severity": "medium",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Axios adjunta la cabecera `X-XSRF-TOKEN` en solicitudes hacia hosts externos cuando `withCredentials` o cookies del navegador están activos.",
+      "recommendation": "Ejecutar `npm install axios@^1.6.0` (recomendado `>=1.7.x`).",
+      "affects": [
+        {
+          "ref": "pkg:npm/axios@1.5.1"
+        }
+      ],
+      "cwes": [
+        352
+      ]
+    },
+    {
+      "id": "CVE-2023-32681",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Al redirigir solicitudes hacia hosts de destino diferentes, requests puede filtrar credenciales de proxy en la cabecera `Proxy-Authorization`.",
+      "recommendation": "Ejecutar `pip install 'requests>=2.31.0'`.",
+      "affects": [
+        {
+          "ref": "pkg:pypi/requests@2.28.0"
+        }
+      ],
+      "cwes": [
+        200
+      ]
+    },
+    {
+      "id": "CVE-2024-22195",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "El filtro `xmlattr` acepta nombres de atributos con espacios, permitiendo inyectar manejadores de eventos HTML maliciosos (XSS).",
+      "recommendation": "Ejecutar `pip install 'Jinja2>=3.1.3'` y activar autoescaping.",
+      "affects": [
+        {
+          "ref": "pkg:pypi/jinja2@3.1.2"
+        }
+      ],
+      "cwes": [
+        79
+      ]
+    },
+    {
+      "id": "CVE-2024-29041",
+      "source": {
+        "name": "NVD / Offline Advisory Catalog"
+      },
+      "ratings": [
+        {
+          "score": 6.1,
+          "severity": "medium",
+          "method": "CVSSv31"
+        }
+      ],
+      "description": "Entradas no confiables pasadas a `res.location()` o `res.redirect()` con esquemas malformados pueden redirigir usuarios a dominios de phishing.",
+      "recommendation": "Ejecutar `npm install express@^4.19.2` y validar URLs contra lista blanca.",
+      "affects": [
+        {
+          "ref": "pkg:npm/express@4.18.2"
+        }
+      ],
+      "cwes": [
+        601
+      ]
+    }
+  ]
+}

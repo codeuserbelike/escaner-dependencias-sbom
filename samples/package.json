@@ -1,0 +1,18 @@
+{
+  "name": "portal-banca-digital-gateway",
+  "version": "1.4.0",
+  "description": "API Gateway y portal web sintético para auditoría de cadena de suministro (SCA/SBOM)",
+  "private": true,
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "~1.5.1",
+    "lodash": "^4.17.18",
+    "jsonwebtoken": "8.5.1",
+    "helmet": "^8.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "eslint": "^9.12.0",
+    "jest": "^29.7.0"
+  }
+}
